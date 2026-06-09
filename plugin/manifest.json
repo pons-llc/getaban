@@ -1,0 +1,39 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "name": {
+    "ja": "GETABAN",
+    "en": "GETABAN"
+  },
+  "description": {
+    "ja": "押印画像をゲタ版セルへ配置し、レコードの添付ファイルフィールドへ保存します。",
+    "en": "japanese traditional stamp culture"
+  },
+  "homepage_url":{
+    "ja": "https://www.pons-llc.com"
+  },
+  "icon": "image/icon.png",
+  "desktop": {
+    "js": [
+      "desktop/getaban-core.js",
+      "desktop/desktop.js"
+    ],
+    "css": [
+      "desktop/desktop.css"
+    ]
+  },
+  "config": {
+    "html": "config/config.html",
+    "js": [
+      "config/getaban-core.js",
+      "config/config.js"
+    ],
+    "css": [
+      "config/config.css"
+    ],
+    "required_params": [
+      "storageAppId"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+<form class="getaban-config js-getaban-config">
+  <h1>GETABAN 設定</h1>
+  <label>
+    押印画像保管アプリID
+    <input name="storageAppId" type="number" min="1" required>
+  </label>
+  <div class="getaban-config-grid">
+    <label>
+      行数
+      <input name="rows" type="number" min="1" max="12" required>
+    </label>
+    <label>
+      列数
+      <input name="columns" type="number" min="1" max="12" required>
+    </label>
+  </div>
+  <div class="getaban-config-grid">
+    <label>
+      行タイトル
+      <textarea name="rowTitles" rows="6"></textarea>
+    </label>
+    <label>
+      列タイトル
+      <textarea name="columnTitles" rows="6"></textarea>
+    </label>
+  </div>
+  <label class="getaban-config-toggle">
+    <input name="hideByStatus" type="checkbox">
+    ステータスによって押印ボタンを制御する
+  </label>
+  <div class="js-getaban-status-section getaban-status-section">
+    <div class="getaban-status-label">押印ボタンを非表示にするステータス</div>
+    <div class="js-getaban-status-list getaban-status-list">読み込み中...</div>
+  </div>
+  <div class="getaban-config-message js-getaban-message"></div>
+  <button type="submit">保存</button>
+</form>

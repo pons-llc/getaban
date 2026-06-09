@@ -1,0 +1,102 @@
+.getaban-config {
+  box-sizing: border-box;
+  max-width: 760px;
+  padding: 24px;
+  color: #1f2937;
+  font-family: sans-serif;
+}
+
+.getaban-config h1 {
+  margin: 0 0 24px;
+  font-size: 24px;
+}
+
+.getaban-config label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.getaban-config input,
+.getaban-config textarea,
+.getaban-config select {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.getaban-config-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.getaban-config-message {
+  min-height: 24px;
+  margin-bottom: 16px;
+  white-space: pre-line;
+  color: #2563eb;
+}
+
+.getaban-config-message.is-error {
+  color: #b91c1c;
+}
+
+.getaban-config-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.getaban-config-toggle input[type="checkbox"] {
+  display: inline;
+  width: auto;
+  margin-top: 0;
+}
+
+.getaban-status-section {
+  margin-bottom: 18px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: #f9fafb;
+}
+
+.getaban-status-label {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.getaban-status-list label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.getaban-status-list input[type="checkbox"] {
+  display: inline;
+  width: auto;
+  margin-top: 0;
+}
+
+.getaban-config button {
+  min-width: 112px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: #1f2937;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

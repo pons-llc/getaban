@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="GETABAN">
+  <rect width="128" height="128" rx="24" fill="#1f2937"/>
+  <rect x="25" y="68" width="78" height="34" rx="4" fill="#fffdf8"/>
+  <path d="M32 76h64M32 85h64M32 94h64M45 70v30M64 70v30M83 70v30" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="64" cy="45" r="23" fill="none" stroke="#dc2626" stroke-width="8"/>
+  <path d="M51 45h26" stroke="#dc2626" stroke-width="7" stroke-linecap="round"/>
+</svg>

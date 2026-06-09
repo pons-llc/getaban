@@ -1,0 +1,14 @@
+{
+  "name": "getaban-kintone-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "kintone plugin and storage app customization for GETABAN stamp board.",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint:quick": "node --check src/common/getaban-core.js && node --check src/storage-app/customize.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
